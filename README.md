@@ -117,6 +117,12 @@ Any GGUF model served by llama.cpp. Tested with:
 - Qwen3.6-27B (NVFP4 quantized)
 - Works with any model that supports function calling in its tokenizer/template
 
+## Hardware Reference
+
+The reference setup uses **Qwen3.6-27B-NVFP4.gguf** served on a machine with an **NVIDIA RTX 5090** via llama.cpp. This configuration delivers responsive tool-call loops for Codex CLI sessions.
+
+If you're running on different hardware, adjust the model size/quantization accordingly. A 27B parameter model in NVFP4 quantization fits comfortably in a single RTX 5090 and provides strong coding performance.
+
 ## FAQ
 
 **Q: Can I use this with models other than Qwen?**
